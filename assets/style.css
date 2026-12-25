@@ -49,6 +49,7 @@ h1{font-size:clamp(3.6rem,9.5vw,8rem);font-weight:800;line-height:.95;letter-spa
 footer{background:var(--marigold);color:var(--pine);padding:clamp(3rem,6vw,5rem) var(--gutter)}
 .mail{font:600 clamp(1.25rem,3.6vw,2.4rem) var(--display);overflow-wrap:anywhere}
 footer p{margin-top:.75rem}
+footer .intro{font-size:1.3rem;margin-bottom:1.25rem}
 
 @media(max-width:48rem){
   .hello{grid-template-columns:minmax(0,1fr)}
