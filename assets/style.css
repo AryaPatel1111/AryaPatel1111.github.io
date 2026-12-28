@@ -31,6 +31,16 @@ h1{font-size:clamp(3.6rem,9.5vw,8rem);font-weight:800;line-height:.95;letter-spa
 .places b{color:var(--marigold);font:700 1.35rem var(--display)}
 .places p{color:var(--mist);margin-top:.35rem}
 
+.built{padding:clamp(4rem,8vw,7rem) var(--gutter) 0}
+.built .note{margin-top:.5rem}
+.built img{width:100%;height:auto;display:block}
+.built article p{margin-top:.5rem}
+.lead{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:1.5rem 3rem;align-items:end;margin-top:2.25rem}
+.lead h3{font-size:clamp(1.9rem,3.2vw,2.75rem);font-weight:700;color:var(--pine)}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2.5rem 4rem;margin-top:3rem}
+.pair article{display:grid;grid-template-columns:minmax(0,13rem) minmax(0,1fr);gap:1.5rem;align-items:start}
+.pair h3{margin-top:-.15em}
+.more{margin-top:2.5rem;font-weight:600}
 .life,.work{padding:clamp(4rem,8vw,7rem) var(--gutter) 0}
 .life>div{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2.5rem 4rem;margin-top:2.5rem}
 .life p{margin-top:.4rem;max-width:34rem}
@@ -60,3 +70,5 @@ footer .intro{font-size:1.3rem;margin-bottom:1.25rem}
   .life>div,.work,.done{grid-template-columns:minmax(0,1fr)}
 }
 @media(max-width:26rem){.done>div:first-child ul{columns:1}}
+@media(max-width:75rem){.pair article{grid-template-columns:minmax(0,1fr)}.pair img{max-width:20rem}}
+@media(max-width:48rem){.lead,.pair{grid-template-columns:minmax(0,1fr)}}
